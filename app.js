@@ -14,5 +14,5 @@ app.use('/', indexRouter)
 
 app.listen(8080, (err)=>{
     console.log("Message Board is live :)")
-    console.log(err)
+    // console.log(err)
 })
