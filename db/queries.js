@@ -6,10 +6,11 @@ async function fetchUsers(){
     return rows
 }
 
-async function insertUsers(senderName, message){
+async function insertMessage(senderName, message){
     await pool.query("INSERT INTO messages (sender, content) VALUES ($1, $2)", [senderName, message])
 }
 
 module.exports = {
     fetchUsers: fetchUsers,
+    insertMessage: insertMessage
 }
