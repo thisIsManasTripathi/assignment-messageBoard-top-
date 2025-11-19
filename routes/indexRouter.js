@@ -6,7 +6,7 @@ indexRouter = Router()
 indexRouter.get('/', fetchMessageController)
 
 indexRouter.post('/', (req, res, next) => {
-
+  
   res.redirect('/')
 })
 
